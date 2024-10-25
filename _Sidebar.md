@@ -6,7 +6,7 @@
    1.3. [Development Installation of GUI](Development-Installation-of-GUI)  
    1.4. [Development Installation of API](Development-Installation-of-API)  
    1.5. [Starting HASCO/Repo](Starting-HASCO-Repo)   
-   1.6. [Stopping HASCO/Repo]()Stopping-HASCO-Repo]   
+   1.6. [Stopping HASCO/Repo](Stopping-HASCO-Repo)   
 2. [Maintaining](Maintaining)  
    2.1. [Upgrading API](Upgrading-API)  
    2.2. [Upgrading GUI](Upgrading-GUI)  
