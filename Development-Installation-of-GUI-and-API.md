@@ -76,5 +76,3 @@ If another service is already running on ports 8081, 3030, 8888, or 9000, you ma
 Once the system is up and running, you can start working with the GUI and API, or proceed to configure additional settings as necessary.
 
 [Back](https://github.com/HADatAc/hascorepo/wiki/Installation)
-
-[Back](https://github.com/HADatAc/hascorepo/wiki/Installation)
