@@ -1,1 +1,5 @@
+4.6.1. [Study Basic Properties (STD)](Study-Basic-Properties-STD)
+
+4.6.2. [Information about Study Object Collections and its Objects (SSD)](Information-about-Study-Object-Collections-and-its-Objects-SSD)
+
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
