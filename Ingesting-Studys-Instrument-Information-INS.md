@@ -1,1 +1,1 @@
-[Back](https://github.com/HADatAc/hascorepo/wiki/Building-Your-First-Knowledge-Graph)
+[Back](Building-Your-First-Scientific-Knowledge-Graph)
