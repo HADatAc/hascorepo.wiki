@@ -5,11 +5,11 @@ Study content can be broadly classified into the following two categories:
 
 The final goal of ingesting the content of a study is to get the data of the study properly annotated with the metadata, and to have the annotated data added into the HASCO/Repo's knowledge graph. 
 
-### Data Stream 
+### Data Streams 
 
 Study data is fed into HASCO/Repo either through **data file streams** and/or **message streams**. A datafile stream can have any number of data files including zero data file, one data files or multiple data files. Thus, in a HASCO/Repo context, even a single data file is considered a data file stream. 
 
-### Metadata Template
+### Metadata Templates
 
 HASCO/Repo uses metadata templates (MTs) to captures scientific knowledge that is not available through data streams. MTs provide a framework for domain experts to identify and define the semantics of the study elements, including study metadata, study object collections (e.g., cohorts), roles that object collections play in studies (e.g., subjects, samples), object properties, and relationships among object collections. MTs encode knowledge at both the study and dataset levels.
 
