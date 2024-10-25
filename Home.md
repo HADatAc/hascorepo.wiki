@@ -10,11 +10,11 @@ This guide contains the following sections:
 
 1. [Installation](installation)  
 
-2. [Maintaining]()  
+2. [Maintaining](maintaining)  
 
-3. [Setting Up]()  
+3. [Setting Up](settingup)  
 
-4. [Building Your First Scientific Knowledge Graph]()  
+4. [Building Your First Scientific Knowledge Graph](knowledgegraph)  
 
-5. [Using HASCO/Repo]()  
+5. [Using HASCO/Repo](using)  
 
