@@ -1,4 +1,4 @@
-
+# 4.3. Ingesting Loaded Content into Knowledge Graph
 
 The blue box in the diagram below shows the categories of metadata files required to ingest the data fed through message streams. The grey box in the diagram below (which includes everything inside of the blue box) shows the categories of metadata files required to ingest the data fed through data files.
  
