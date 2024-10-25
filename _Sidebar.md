@@ -12,7 +12,7 @@
    2.2. [Upgrading GUI](Upgrading-GUI)  
 3. [Setting Up](Setting-Up)  
    3.1. [Software Configuration](Software-Configuration)   
-   3.2. [Knowledge Graph Bootstrap](Knowledge-Graph-Bootstrap)   
+   3.2. [Knowledge Graph Bootstrap](Knowledge-Graph-Bootstrap)  
 4. [Building Your First Scientific Knowledge Graph](Building-Your-First-Scientific-Knowledge-Graph)  
    4.1. [Your First Study's Content]()  
    4.2. [Loading Content into the Repository]()  
