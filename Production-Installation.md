@@ -1,3 +1,3 @@
-1.1. [Production Installation](https://github.com/HADatAc/hascorepo/wiki/Production-Installation)
+1.1. Production Installation
 
 [Back](https://github.com/HADatAc/hascorepo/wiki/Installation)
