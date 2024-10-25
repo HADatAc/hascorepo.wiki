@@ -24,4 +24,6 @@ Finally, and optional DOI file may be used to annotate the Digital Object Identi
 
 [Next](Ingesting-Studys-Instrument-Information-INS)
 
+[Previous](Loading-Content-into-the-Repository)
+
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
