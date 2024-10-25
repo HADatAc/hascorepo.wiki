@@ -1,3 +1,5 @@
+[[HomeSidebar]]
+
 Welcome to HASCO/Repo documentation!
 
 A. [HASCO/Repo Getting Started](HASCO-Repo-Getting-Started)
