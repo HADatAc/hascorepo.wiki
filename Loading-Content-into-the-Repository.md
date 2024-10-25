@@ -10,4 +10,6 @@ In HASCO/Repo, the loading of content into the repository consists of a user sel
 
 [Next](Ingesting-Loaded-Content-into-Knowledge-Graph)
 
+[Previous](Study-Content)
+
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
