@@ -10,9 +10,9 @@
 
 4.6. [Ingesting Study's Information (DSG)](https://github.com/HADatAc/hascorepo/wiki/Ingesting-Studys-Information-DSG)
 
-4.7. [Ingesting Information about content's sources (STR)](https://github.com/HADatAc/hascorepo/wiki/Ingesting-Information-about-contents-sources-STR)
+4.7. [Ingesting Semantic Data Dictionaries (SDD)](https://github.com/HADatAc/hascorepo/wiki/Ingesting-Semantic-Data-Dictionaries-SDD)
 
-4.8. [Ingesting Semantic Data Dictionaries (SDD)](https://github.com/HADatAc/hascorepo/wiki/Ingesting-Semantic-Data-Dictionaries-SDD)
+4.8. [Ingesting Information about content's sources (STR)](https://github.com/HADatAc/hascorepo/wiki/Ingesting-Information-about-contents-sources-STR)
 
 4.9. [Ingesting Data Acquisitions (DA)](https://github.com/HADatAc/hascorepo/wiki/Ingesting-Data-Acquisitions-DA)
 
