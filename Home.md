@@ -14,7 +14,7 @@ This guide contains the following sections:
 
 3. [Setting Up](Setting-Up)  
 
-4. [Building Your First Scientific Knowledge Graph](Building-Your-First-Knowledge-Graph)  
+4. [Building Your First Scientific Knowledge Graph](Building-Your-First-Scientific-Knowledge-Graph)  
 
 5. [Using HASCO/Repo](Using-HASCO-Repo)  
 
