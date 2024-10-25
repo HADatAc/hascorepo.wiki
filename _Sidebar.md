@@ -23,7 +23,7 @@
    4.7. [Ingesting Information about content's sources (STR)](Ingesting-Information-about-contents-sources-STR)  
    4.8. [Ingesting Semantic Data Dictionaries (SDD)](Ingesting-Semantic-Data-Dictionaries-SDD)  
    4.9. [Ingesting Data Acquisitions (DA)](Ingesting-Data-Acquisitions-DA)  
-5. [Using HASCO/Repo](Using HASCO/Repo)  
+5. [Using HASCO/Repo](Using-HASCO-Repo)  
    5.1. [Searching Inside the Scientific Knowledge Graph](Searching-Inside-the-Scientific-Knowledge-Graph)  
         5.1.1. [Searching Studies](Searching-Studies)  
         5.1.2. [Searching Study's Elements](Searching-Studys-Elements)  
