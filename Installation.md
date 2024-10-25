@@ -15,3 +15,5 @@ Installation
 1.7. [Starting HASCO/Repo](https://github.com/HADatAc/hascorepo/wiki/Installation)
 
 1.8. [Stopping HASCO/Repo](https://github.com/HADatAc/hascorepo/wiki/Installation)
+
+Back to [Getting Started]()
