@@ -12,7 +12,7 @@ This guide contains the following sections:
 
 2. [Maintaining](Maintaining)  
 
-3. [Setting Up](Setting_Up)  
+3. [Setting Up](Setting Up)  
 
 4. [Building Your First Scientific Knowledge Graph](Build_Knowledge_Graph)  
 
