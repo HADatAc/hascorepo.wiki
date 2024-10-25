@@ -1,3 +1,5 @@
+# 4.2. Loading Content into the Repository
+
 The final goal of working with a knowledge graph-based repository is to feed knowledge into the repository's knowledge graph. This process of feeding knowledge into the repository consists of two phases: 
 
 ### Loading Content into the Repository
