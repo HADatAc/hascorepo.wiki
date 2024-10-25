@@ -1,4 +1,4 @@
-# 4.1 Sudy Content
+# 4.1 Study Content
 
 Study content can be broadly classified into the following two categories: 
 
