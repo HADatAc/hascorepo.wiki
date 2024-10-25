@@ -1,4 +1,4 @@
-4.1. [Your First Study's Content](https://github.com/HADatAc/hascorepo/wiki/Your-First-Studys-Content)
+4.1. [Study Content](https://github.com/HADatAc/hascorepo/wiki/Study-Content)
 
 4.2. [Loading Content into the Repository](https://github.com/HADatAc/hascorepo/wiki/Loading-Content-into-the-Repository)
 
