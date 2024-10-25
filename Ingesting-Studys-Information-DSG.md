@@ -12,4 +12,6 @@ The DSG contains the following two specific sheets:Studies are where data acquis
 
 [Next](Ingesting-Semantic-Data-Dictionaries-SDD)
 
+[Previous](Ingesting-Instruments-Deployment-Information-DP2)
+
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
