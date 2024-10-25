@@ -1,4 +1,9 @@
-Study content can be broadly classified as scientific data (or just **data**) and any piece of knowledge about the study and its data that we often call **metadata**. The final goal of ingesting the content of a study is to get the data of the study properly annotated with the metadata, and to have the annotated data added into the HASCO/Repo's knowledge graph. 
+Study content can be broadly classified into the following two categories: 
+
+* [data category]: it is the scientific data (or just **data**) and 
+* [metadata category]: it is any piece of knowledge about the study and its data. 
+
+The final goal of ingesting the content of a study is to get the data of the study properly annotated with the metadata, and to have the annotated data added into the HASCO/Repo's knowledge graph. 
 
 ### Data Stream 
 
