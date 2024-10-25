@@ -1,8 +1,8 @@
 [Getting Started]()   
 
 1. [Installation](Installation)  
-   1.1. [Installing for Linux (Production)]()  
-   1.2. [Installing for Linux (Development)]()  
+   1.1. [Production Installation]()  
+   1.2. [Development Installion of GUI and API]()  
    1.3. [Installing for MacOS (Production)]()  
    1.4. [Installing for MacOS (Development)]()  
    1.5. [Installing for Windows (Production)]()  
