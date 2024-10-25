@@ -8,6 +8,6 @@ The DSG contains the following two specific sheets:Studies are where data acquis
 
 4.6.2. [Information about Study Object Collections (SSD)](Information-about-Study-Object-Collections)
 
-
+[Next](Ingesting-Information-about-contents-sources-STR)
 
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
