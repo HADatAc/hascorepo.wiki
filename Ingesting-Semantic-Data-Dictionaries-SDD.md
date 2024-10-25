@@ -4,4 +4,6 @@ SDD metadata templates describe the meaning of values in terms of objects and th
 
 [Next](Ingesting-Information-about-contents-sources-STR)
 
+[Previous](Ingesting-Studys-Information-DSG)
+
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
