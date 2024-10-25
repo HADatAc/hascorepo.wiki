@@ -9,7 +9,7 @@
    1.3. [Installing for Windows (Development)]()  
    1.8. [Starting HADatAc]()   
    1.9. [Stopping HADatAc]()   
-2. [Maintaining]()
+2. [Maintaining]()  
    2.1. [Upgrading API]()  
    2.2. [Upgrading GUI]()  
 3. [Setting Up]()  
