@@ -16,5 +16,5 @@ This guide contains the following sections:
 
 4. [Building Your First Scientific Knowledge Graph](Build-Your-First-Knowledge-Graph)  
 
-5. [Using HASCO/Repo](Using-HASCO/Repo)  
+5. [Using HASCO/Repo](Using-HASCO-Repo)  
 
