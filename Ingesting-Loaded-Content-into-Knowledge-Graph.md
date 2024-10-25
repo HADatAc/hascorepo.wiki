@@ -22,4 +22,4 @@ To keep things simple, we suggest that during the process of ingesting study con
 
 Finally, and optional DOI file may be used to annotate the Digital Object Identifier (DOI) that was used to derive the data in a DA file, if any. This file can only be submitted for ingestion after the DA files have been ingested.
 
-[Back](https://github.com/HADatAc/hascorepo/wiki/Building-Your-First-Scientific-Knowledge-Graph)
+[Back](Building-Your-First-Scientific-Knowledge-Graph)
