@@ -4,4 +4,6 @@ STR metadata templates identify if data are acquired as a stream of data files o
 
 [Next](Ingesting-Data-Acquisitions-DA)
 
+[Previous](Ingesting-Semantic-Data-Dictionaries-SDD)
+
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
