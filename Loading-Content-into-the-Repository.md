@@ -6,4 +6,6 @@ In HASCO/Repo, the loading of content into the repository consists of a user sel
 
 ### Ingesting Knowledge from Loaded Content
 
-[Back](https://github.com/HADatAc/hascorepo/wiki/Building-Your-First-Scientific-Knowledge-Graph)
+[Next](Ingesting-Loaded-Content-into-Knowledge-Graph)
+
+[Back](Building-Your-First-Scientific-Knowledge-Graph)
