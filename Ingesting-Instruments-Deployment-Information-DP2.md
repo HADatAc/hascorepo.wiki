@@ -4,4 +4,6 @@ DP2 metadata templates are used to comprehensively describe the measurement infr
 
 [Next](Ingesting-Studys-Information-DSG)
 
+[Previous](Ingesting-Studys-Instrument-Information-INS)
+
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
