@@ -2,6 +2,8 @@ The final goal of working with a knowledge graph-based repository is to feed kno
 
 ### Loading Content into the Repository
 
+In HASCO/Repo, the loading of content into the repository consists of a repository user selecting the desired file using a file dialog, ensuring it meets the application’s format (cvs or xlsx). After confirming their selection, they click an "Upload" button. The application then processes the file, validating the data and checking for errors. The user receives feedback on the upload status—either a success message or details about any issues that need to be addressed.
+
 ### Ingesting Knowledge from Loaded Content
 
 [Back](https://github.com/HADatAc/hascorepo/wiki/Building-Your-First-Scientific-Knowledge-Graph)
