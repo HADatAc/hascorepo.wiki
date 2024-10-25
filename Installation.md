@@ -16,4 +16,4 @@ Installation
 
 1.8. [Stopping HASCO/Repo](https://github.com/HADatAc/hascorepo/wiki/Installation)
 
-Back to [Getting Started]()
+Back to [Getting Started](https://github.com/HADatAc/hascorepo/wiki)
