@@ -1,9 +1,6 @@
 Welcome to HASCO/Repo documentation!
 
-1. What is HASCO/Repo
+A. HASCO/Repo Getting Started
 
-2. Installing HASCO/Repo
+B. HASCO/Repo Technical Guide
 
-2.1. Intalling HASCO/Repo in Production
-
-2.2. Installing HASCO/Repo in Development
