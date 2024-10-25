@@ -1,4 +1,4 @@
-[Getting Started]()   
+[Getting Started](https://github.com/HADatAc/hascorepo/wiki)   
 
 1. [Installation](Installation)  
    1.1. [Production Installation](Production-Installation)  
