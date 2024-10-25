@@ -8,7 +8,7 @@ If the interest is of contributing/modifying/improving HASCO/Repo features, it i
 
 1.3. [Development Installation of GUI](https://github.com/HADatAc/hascorepo/wiki/Development-Installation-of-GUI)
 
-1.4. [Development Installation of API](https://github.com/HADatAc/hascorepo/wiki/Developmnet-Installation-of-API)
+1.4. [Development Installation of API](https://github.com/HADatAc/hascorepo/wiki/Development-Installation-of-API)
 
 1.5. [Starting HASCO/Repo](https://github.com/HADatAc/hascorepo/wiki/Starting-HASCO-Repo)
 
