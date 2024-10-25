@@ -15,3 +15,6 @@
 4.8. [Ingesting Semantic Data Dictionaries (SDD)](https://github.com/HADatAc/hascorepo/wiki/)
 
 4.9. [Ingesting Data Acquisitions (DA)](https://github.com/HADatAc/hascorepo/wiki/)
+
+
+[Back](https://github.com/HADatAc/hascorepo/wiki)
