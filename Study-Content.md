@@ -1,3 +1,5 @@
+# 4.1 Sudy Content
+
 Study content can be broadly classified into the following two categories: 
 
 * **data category**: it is the scientific data (or the "proper" data) of the study, which is often stored inside of spreadsheets, data bases, and in data centers 
