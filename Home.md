@@ -8,13 +8,13 @@ For technical questions about HASCO/Repo, we suggest the reading of the [HASCO/R
 
 This guide contains the following sections:    
 
-1. [Installation](installation)  
+1. [Installation](Installation)  
 
-2. [Maintaining](maintaining)  
+2. [Maintaining](Maintaining)  
 
-3. [Setting Up](settingup)  
+3. [Setting Up](Setting_Up)  
 
-4. [Building Your First Scientific Knowledge Graph](knowledgegraph)  
+4. [Building Your First Scientific Knowledge Graph](Build_Knowledge_Graph)  
 
 5. [Using HASCO/Repo](using)  
 
