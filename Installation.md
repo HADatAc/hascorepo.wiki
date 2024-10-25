@@ -8,9 +8,9 @@ Installation
 
 1.4. [Development Installation of API](https://github.com/HADatAc/hascorepo/wiki/Installation)
 
-1.7. [Starting HASCO/Repo](https://github.com/HADatAc/hascorepo/wiki/Installation)
+1.5. [Starting HASCO/Repo](https://github.com/HADatAc/hascorepo/wiki/Installation)
 
-1.8. [Stopping HASCO/Repo](https://github.com/HADatAc/hascorepo/wiki/Installation)
+1.6. [Stopping HASCO/Repo](https://github.com/HADatAc/hascorepo/wiki/Installation)
 
 
 [Back](https://github.com/HADatAc/hascorepo/wiki)
