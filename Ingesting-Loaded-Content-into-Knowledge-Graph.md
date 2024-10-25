@@ -1,6 +1,4 @@
-In this section we describe the process of organizing the data and metadata files of a study and putting them in the order required for them to be ingested. The actual process of ingesting each individual file is described in [Section 3.2.2](https://github.com/paulopinheiro1234/hadatac/wiki/3.2.-Manage-Data-File-Ingestion#322-manual-submission-of-data-file-for-ingestion). 
-
-The final goal of ingesting the content of a study is to get the data of the study ingested. Study data can be fed into HADatAc either through a collection of data files (DA files), a collection of message streams, or a combination of data files and message streams. 
+The final goal of ingesting the content of a study is to get the data of the study properly annotated with the metadata, and to have the annotated data added into the HASCO/Repo's knowledge graph. Study data can be fed into HASCO/Repo either through a collection of data files (DA files), a collection of message streams, or a combination of data files and message streams. 
 
 The blue box in the diagram below shows the categories of metadata files required to ingest the data fed through message streams. The grey box in the diagram below (which includes everything inside of the blue box) shows the categories of metadata files required to ingest the data fed through data files.
  
