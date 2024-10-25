@@ -1,1 +1,3 @@
+Semantic Study Design (or SSDs) describe study objects known at the time studies are designed. An SSD describes a scientific study in terms of its objects and object collections. Data in a study are values of an object’s properties. In order to properly organize study data we need to be able to describe the study in terms of its objects. 
+
 [Back](https://github.com/HADatAc/hascorepo/wiki/Ingesting-Studys-Information-DSG)
