@@ -18,6 +18,8 @@ Once HASCO/Repo is installed in a local machine, you may need to learn [start](S
 
 1.6. [Stopping HASCO/Repo](Stopping-HASCO-Repo)
 
-Once HASCO/Repo is installed, it is required to go over the setting up procedure to certify that the repository is adjusted to work to your necessity.
+If the HASCO/Repo has just been installed, it should have the latest stable version of the code (in case of a production installation) or the latest development version of the code (in case of a development installation). However, it is advised for repository administrators to regularly review the maintenance procedures to keep the repository working properly. 
+
+Once HASCO/Repo is installed, it is required to go over the [setting up](https://github.com/HADatAc/hascorepo/wiki/Setting-Up) procedure to certify that the repository is adjusted to work to your necessity.
 
 [Back](https://github.com/HADatAc/hascorepo/wiki)
