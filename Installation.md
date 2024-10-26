@@ -1,7 +1,10 @@
 # 1. Installation
+
 If the interest is of playing with HASCO/Repo, it is recommended to use the [Production Installation](Production-Installation) procedure. The procedure is going to be used to produce a complete local installation of HASCO/Repo with both the GUI and API environments all set for immediate use.
 
 If the interest is of contributing/modifying/improving HASCO/Repo features, it is recommended to use [Development Installation of GUI and API](Development-Installation-of-GUI-and-API) procedure.  
+
+Once HASCO/Repo is installed in a local machine, you may need to learn [start](Starting-HASCO-Repo) and [stop](Stopping-HASCO-Repo) the instance. Also note that when your local machine is shut down, it may affect whether the repository will be working, which is another reason to learn how to start and stop the repository.
 
 1.1. [Production Installation](Production-Installation)
 
