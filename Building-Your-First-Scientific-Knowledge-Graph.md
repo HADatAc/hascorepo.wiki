@@ -1,3 +1,5 @@
+# 4. Building Your First Scientific Knowledge Graph
+
 The best way of learning how a HASCO/Repo repository works is going through the process of uploading and ingesting a complete study into the infrastructure, searching the knowledge graph's content once it is built, and eventually analysing the knowledge graph's content to draw some conclusions.
 
 This process is documented below, and it is based on the ingestion of a demo study available in this documentation.  
