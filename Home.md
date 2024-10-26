@@ -1,4 +1,4 @@
-![hasco/repo getting started logo](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/HASCO:Repo-Getting-Started-Guide.png?raw=true)
+<img src="https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/HASCO:Repo-Getting-Started-Guide.png?raw=true" alt="hasco/repo getting started logo" style="height: 200px;">
 
 Welcome to HASCO/Repo documentation! This is the right place to learn how to install and play with the HASCO/Repo repository.
 
