@@ -1,8 +1,6 @@
+# HASCO/Repo's Getting Started Guide
 
-
-Welcome to HASCO/Repo documentation!
-
-This is the [HASCO/Repo's Getting Started Guide](https://github.com/HADatAc/hascorepo/wiki). 
+Welcome to HASCO/Repo documentation! This is the right place to learn how to install and play with the HASCO/Repo.
 
 For technical questions about HASCO/Repo, we suggest the reading of the [HASCO/Repo Technical Guide](https://github.com/HADatAc/hascorepo-tech-guide/wiki) (please note that this guide is still under development).
 
