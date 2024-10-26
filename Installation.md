@@ -1,3 +1,4 @@
+# 1. Installation
 If the interest is of playing with HASCO/Repo, it is recommended to use the Production Installation procedure. The procedure is going to be used to produce a complete local installation of HASCO/Repo with both the GUI and API environments all set for immediate use.
 
 If the interest is of contributing/modifying/improving HASCO/Repo features, it is recommended to use Development Installation procedure.  
