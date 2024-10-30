@@ -1,4 +1,4 @@
-
+# 4.3. Ingesting Loaded Content into Knowledge Graph
 
 The blue box in the diagram below shows the categories of metadata files required to ingest the data fed through message streams. The grey box in the diagram below (which includes everything inside of the blue box) shows the categories of metadata files required to ingest the data fed through data files.
  
@@ -21,5 +21,9 @@ For the ingestion of any given DA file, the ingestion of all the following is re
 To keep things simple, we suggest that during the process of ingesting study content, when SDD files are ingested, all the SDD files for that study are ingested one after the other. The same suggestion is valid for DPL and STR files.
 
 Finally, and optional DOI file may be used to annotate the Digital Object Identifier (DOI) that was used to derive the data in a DA file, if any. This file can only be submitted for ingestion after the DA files have been ingested.
+
+[Next](Ingesting-Studys-Instrument-Information-INS)
+
+[Previous](Loading-Content-into-the-Repository)
 
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
