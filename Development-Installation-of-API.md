@@ -19,19 +19,12 @@ git clone https://github.com/HADatAc/hascorepo.git
 
 cd hascorepo
 ```
-### Switch to the Development Branch
-
-For development purposes, switch to the DEVELOPMENT_V0.8 branch to ensure that you're working with the latest development version:
-
-```
-git checkout DEVELOPMENT_V0.8
-```
 ### Start the API Development Environment
 
 Use Docker Compose to build and start the container for the API service. In the hascorepo directory, run:
 
 ```
-docker-compose up --build hascoapi
+docker-compose -f docker-compose-hascoapi-development.yml up --build -d
 ```
 This will build and start the drupal container, along with the necessary services such as the database.
 

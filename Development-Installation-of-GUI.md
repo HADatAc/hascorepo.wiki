@@ -19,14 +19,6 @@ git clone https://github.com/YOUR-USERNAME/hascorepo.git
 
 cd hascorepo
 ```
-### Switch to the Development Branch
-
-For development purposes, switch to the DEVELOPMENT_V0.8 branch to ensure that you're working with the latest development version:
-
-```
-git checkout DEVELOPMENT_V0.8
-```
-
 ### Start the GUI Development Environment
 
 Since the entrypoint.sh script already handles the automatic installation of modules, themes, and other Drupal configurations, you can directly start the environment using Docker Compose.
@@ -34,7 +26,7 @@ Since the entrypoint.sh script already handles the automatic installation of mod
 To run only the GUI environment (Drupal), execute:
 
 ```
-docker-compose up --build drupal
+docker-compose -f docker-compose-hascogui-development.yml up --build -d
 ```
 This will build and start the drupal container, along with the necessary services such as the database.
 

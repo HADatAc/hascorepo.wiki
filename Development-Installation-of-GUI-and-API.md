@@ -19,20 +19,13 @@ git clone https://github.com/HADatAc/hascorepo.git
 
 cd hascorepo
 ```
-### Switch to the Development Branch
-
-For development purposes, switch to the DEVELOPMENT_V0.8 branch to ensure that you're working with the latest development version:
-
-```
-git checkout DEVELOPMENT_V0.8
-```
 
 ### Build and Start the Containers
 
 Use Docker Compose to build and start the containers for both the Drupal interface and the database:
 
 ```
-docker-compose up --build
+docker-compose -f docker-compose-hascorepo-development.yml up --build -d
 ```
 This command will:
 

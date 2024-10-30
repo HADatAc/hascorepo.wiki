@@ -25,7 +25,7 @@ cd hascorepo
 Use Docker Compose to build and start the containers for both the Drupal interface and the database:
 
 ```
-docker-compose up --build
+docker-compose -f docker-compose-hascorepo.yml up --build -d
 ```
 This command will:
 

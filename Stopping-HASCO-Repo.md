@@ -7,13 +7,13 @@ If you started the containers in the foreground (by running docker-compose up), 
 
 Alternatively, you can run the following command in any terminal window:
 ```
-docker-compose down
+docker-compose -f docker-compose-hascorepo.yml down
 ```
 This command will stop and remove all containers defined in the docker-compose.yml file, ensuring a clean shutdown of the system.
 
 If you want to stop, remove all containers and volumes you can run the following command:
 ```
-docker-compose down -v
+docker-compose -f docker-compose-hascorepo.yml down -v
 ```
 
 ## Verify the Stopping Process

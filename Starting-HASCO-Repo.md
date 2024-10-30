@@ -16,14 +16,14 @@ Open a terminal and navigate to the directory where you cloned the HASCO/Repo re
 ### Development Environment
 To start the HASCO/Repo system, run the following command:
 ```
-docker-compose up -d
+docker-compose -f docker-compose-hascorepo.yml up --build -d
 ```
 This command will start all services defined in the docker-compose.yml file.
 
 ### Development Environment
 To start the HASCO/Repo system, run the following command:
 ```
-docker-compose up --build -d
+docker-compose -f docker-compose-hascorepo-development.yml up --build -d
 ```
 
 ## Access the Services
