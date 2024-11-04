@@ -12,7 +12,7 @@ Once HASCO/Repo is installed in a local machine, you may need to learn [start](S
 
 1.3. [Development Installation of GUI](Development-Installation-of-GUI)
 
-   * 1.3.1. [Using Visual Studio Code](Development-GUI-using-Visual-Code)
+   * 1.3.1. [Using Visual Studio Code](Development-of-GUI-using-Visual-Studio-Code)
 
 1.4. [Development Installation of API](Development-Installation-of-API)
 
