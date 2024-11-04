@@ -1,4 +1,4 @@
-# 1.3.1 Development GUI using Visual Code
+# 1.3.1 Development of GUI using Visual Studio Code
 
 In case you are using Visual Code has your development tool, you can connect to your Docker volume using a Visual Code Extension called '_**Dev Containers**_'.
 
