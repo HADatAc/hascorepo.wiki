@@ -4,7 +4,8 @@
    1.1. [Production Installation](Production-Installation)  
    1.2. [Development Installation of GUI and API](Development-Installation-of-GUI-and-API)  
    1.3. [Development Installation of GUI](Development-Installation-of-GUI)\
-      1.3.1. [Using Visual Code](Development-GUI-using-Visual-Code)\
+      * 1.3.1. [Using Visual Code](Development-GUI-using-Visual-Code)
+
    1.4. [Development Installation of API](Development-Installation-of-API)  
    1.5. [Starting HASCO/Repo](Starting-HASCO-Repo)   
    1.6. [Stopping HASCO/Repo](Stopping-HASCO-Repo)   
