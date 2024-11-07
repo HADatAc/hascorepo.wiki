@@ -19,6 +19,27 @@ git clone https://github.com/HADatAc/hascorepo.git
 
 cd hascorepo
 ```
+
+### Step 2: Stop Existing HASCO/Repo API Containers and Clear Volumes
+
+If you have previously run the HASCO/Repo-Development API, it’s recommended to stop any existing API containers and remove their associated volumes. This helps ensure that no previous configurations, data, or active containers interfere with the new setup.
+
+To stop the existing API containers and clear any saved volumes, run:
+
+```
+docker-compose -f docker-compose-hascoapi-development.yml down -v
+```
+
+This command will:
+
+- Stop all running HASCO/Repo-API-Development containers, ensuring no residual processes remain.
+- Remove any associated volumes to clear any stored data or configurations from previous installations, ensuring a clean slate for the current setup.
+
+Running this command helps avoid any potential issues related to:
+
+- **Stale volumes**: Previously saved data in volumes could interfere with the fresh installation.
+- **Container conflicts**: If containers are already running, Docker Compose may encounter conflicts trying to start new ones on the same ports or networks.
+
 ### Start the API Development Environment
 
 Use Docker Compose to build and start the container for the API service. In the hascorepo directory, run:
@@ -26,15 +47,16 @@ Use Docker Compose to build and start the container for the API service. In the 
 ```
 docker-compose -f docker-compose-hascoapi-development.yml up --build -d
 ```
-This will build and start the drupal container, along with the necessary services such as the database.
+This will build and start the api container, along with the necessary services such as the database.
 
-### Access the HASCO/Repo API
+### Access the HASCO/Repo-Development API
 
 Once the container is up and running, you can access the API in your web browser at:
 
 ```
 http://localhost:9000
 ```
+
 ### API Testing
 For testing the API endpoints, you can use tools like Postman or cURL. Ensure your API endpoints are functioning correctly.
 
@@ -55,19 +77,6 @@ If you encounter issues while developing, you can check the logs for the API con
 docker logs hascoapi
 ```
 This will help you troubleshoot any problems you may face during development.
-
-## Troubleshooting
-### Port Conflicts
-If port 9000 is already in use by another service, modify the docker-compose.yml file to use a different port for the API service.
-
-### API Not Responding
-If the API is not responding:
-
-Ensure the API container is running properly by checking the container status with:
-
-```
-docker ps
-```
 
 ## Next Steps
 With the API development environment set up, you can now modify the API code, add new features, or debug existing functionality. Utilize the provided endpoints for testing and ensure to run unit tests frequently to maintain code integrity.

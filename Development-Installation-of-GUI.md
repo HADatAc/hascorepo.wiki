@@ -10,16 +10,37 @@ Before starting, ensure that you have the following installed:
 - Git: To clone the repository and manage version control. Install it here: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
 ## Steps
-### Clone the HASCO/Repo Repository
+### Step 1: Clone the HASCO/Repo Repository
 
 First, clone the repository to your local machine:
 
 ```
-git clone https://github.com/YOUR-USERNAME/hascorepo.git
+git clone https://github.com/HADatAc/hascorepo.git
 
 cd hascorepo
 ```
-### Start the GUI Development Environment
+
+### Step 2: Stop Existing HASCO/Repo-Development GUI Containers and Clear Volumes
+
+If you have previously run the HASCO/Repo-Development GUI, it’s recommended to stop any existing GUI containers and remove their associated volumes. This helps ensure that no previous configurations, data, or active containers interfere with the new setup.
+
+To stop the existing GUI containers and clear any saved volumes, run:
+
+```
+docker-compose -f docker-compose-hascogui-development.yml down -v
+```
+
+This command will:
+
+- Stop all running HASCO/Repo-Development containers, ensuring no residual processes remain.
+- Remove any associated volumes to clear any stored data or configurations from previous installations, ensuring a clean slate for the current setup.
+
+Running this command helps avoid any potential issues related to:
+
+- **Stale volumes**: Previously saved data in volumes could interfere with the fresh installation.
+- **Container conflicts**: If containers are already running, Docker Compose may encounter conflicts trying to start new ones on the same ports or networks.
+
+### Step 3: Start the GUI Development Environment
 
 Since the entrypoint.sh script already handles the automatic installation of modules, themes, and other Drupal configurations, you can directly start the environment using Docker Compose.
 
@@ -30,15 +51,13 @@ docker-compose -f docker-compose-hascogui-development.yml up --build -d
 ```
 This will build and start the drupal container, along with the necessary services such as the database.
 
-### Access the HASCO/Repo GUI
+### Step 4: Access the HASCO/Repo-Development GUI
 
 Once the container is up and running, you can access the GUI in your web browser at:
 
 ```
 http://localhost:8081
 ```
-
-### Login to Drupal Admin
 
 Use the following credentials to log into the admin interface and manage content or further customize the GUI:
 
@@ -51,25 +70,15 @@ http://localhost:8081/user/login
 ```
 
 ## Debugging
-If you encounter issues while developing, you can check the logs for the API container:
+If you encounter issues while developing, you can check the logs for the GUI container:
 ```
-docker logs hascoapi
+docker logs hascogui
 ```
 This will help you troubleshoot any problems you may face during development.
 
-## Troubleshooting
-
-### Port Conflicts
-
-If you are running other services on port 8081, adjust the port mapping in the docker-compose.yml file accordingly.
-
-### Database Connection Issues
-
-Since the GUI requires a database, ensure that the db container is running properly, this may take some time.
-
 ## Next Steps
 
-After setting up the GUI development environment, you can proceed with your front-end changes or theme customizations. The system is now ready for development, and further integration with the API can be done in future steps.
+After setting up the GUI development environment, you can proceed with your front-end changes or theme customizations. The system is now ready for development, and further integration with the GUI can be done in future steps.
 
 
 [Back](https://github.com/HADatAc/hascorepo/wiki/Installation)

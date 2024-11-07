@@ -13,18 +13,24 @@ docker-compose --version
 Open a terminal and navigate to the directory where you cloned the HASCO/Repo repository.
 
 ## Start the Containers
-### Development Environment
+
+### Production Environment
 To start the HASCO/Repo system, run the following command:
 ```
 docker-compose -f docker-compose-hascorepo.yml up --build -d
 ```
-This command will start all services defined in the docker-compose.yml file.
+This command will:
+
+- Build and start all containers defined in docker-compose-hascorepo.yml.
+- Launch all required services, including the database, API, and GUI in production mode.
 
 ### Development Environment
-To start the HASCO/Repo system, run the following command:
+For development, you can use the development-specific configuration to start both the GUI and API:
+
 ```
 docker-compose -f docker-compose-hascorepo-development.yml up --build -d
 ```
+This will start all services in development mode, enabling easier testing and debugging for the GUI and API.
 
 ## Access the Services
 Once the containers are running, you can access the following services:
@@ -39,6 +45,7 @@ Once the containers are running, you can access the following services:
 The API will be accessible at http://localhost:9000.
 
 ## Troubleshooting
+
 ### Containers Not Starting
 If any container fails to start, check the logs for that specific container:
 
