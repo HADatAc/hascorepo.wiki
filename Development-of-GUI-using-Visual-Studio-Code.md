@@ -27,7 +27,7 @@
 
 ### OPEN PROCEDURE
 
-After you have connect to the docker container, go to menu ** FILE >> OPEN FOLDER.<br><br>
+After you have connect to the docker container, go to menu **FILE >> OPEN FOLDER**.<br><br>
 
 On the Search bar the **/root/** path will be displayed, alter this path value according to the next locations!
 
