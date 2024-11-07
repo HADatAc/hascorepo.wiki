@@ -21,7 +21,8 @@
 
 6. Finally the running containers should be presented and you just have to select the appropriate one.<br><br>
 ![](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/1.3.1.f.png?raw=true)
-
+<br><br>
+##
 ## How to open file locations and were are they located?<br><br>
 
 ### OPEN PROCEDURE
