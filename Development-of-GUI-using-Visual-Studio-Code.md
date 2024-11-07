@@ -5,21 +5,39 @@
 <br><br>You can connect to your Docker volume using a Visual Studio Code Extension called '_**Dev Containers**_'.<br><br>
 
 1. On your Visual Code instalation go to the Extensions icon on the left.<br><br>
-![image](https://github.com/user-attachments/assets/533b8a81-f704-492d-a80d-bf44a716ad19)<br>
+![](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/1.3.1.a.png?raw=true)<br>
 
 2. Search for '_**Dev Containers**_', and click Install<br><br>
-![image](https://github.com/user-attachments/assets/6ee52e49-cf61-400f-bcf2-198bc6bd7a00)<br>
+![](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/1.3.1.b.png?raw=true)
 
 3. Confirm instalation has been made<br><br>
-![image](https://github.com/user-attachments/assets/1cf5c7d4-f820-4af6-8e1b-d18a13bc10ae)
+![](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/1.3.1.c.png?raw=true)
 
 4. Now connect to a container by pressing on the Visual Studio Code windows the bottom-left icon<br><br>
-![image](https://github.com/user-attachments/assets/e3e2cc08-d805-429c-ba98-5b112a23f331)
+![](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/1.3.1.d.png?raw=true)
 
 5. Select option _**Attach to Running Container**_<br><br>
-![image](https://github.com/user-attachments/assets/8de205da-2e17-488a-a36b-0b1cc45331fc)
+![](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/1.3.1.e.png?raw=true)
 
 6. Finally the running containers should be presented and you just have to select the appropriate one.<br><br>
-![image](https://github.com/user-attachments/assets/efbf3495-1297-4eb2-82a7-43ba915b64d4)
+![](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/1.3.1.f.png?raw=true)
+<br><br>
+##
+## How to open file locations and were are they located?<br><br>
 
+### OPEN PROCEDURE
+
+After you have connect to the docker container, go to menu **FILE >> OPEN FOLDER**.<br><br>
+
+On the Search bar the **/root/** path will be displayed, alter this path value according to the next locations!
+
+### DRUPAL files Location
+
+`/var/www/html/`
+
+### HASCOAPI files location
+
+`/hascoapi/`
+
+<br><br>
 [Back](https://github.com/HADatAc/hascorepo/wiki/Installation)
