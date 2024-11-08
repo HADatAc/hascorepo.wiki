@@ -40,7 +40,7 @@ Running this command helps avoid any potential issues related to:
 - **Stale volumes**: Previously saved data in volumes could interfere with the fresh installation.
 - **Container conflicts**: If containers are already running, Docker Compose may encounter conflicts trying to start new ones on the same ports or networks.
 
-### Start the API Development Environment
+### Step 3: Start the API Development Environment
 
 Use Docker Compose to build and start the container for the API service. In the hascorepo directory, run:
 
@@ -49,27 +49,28 @@ docker-compose -f docker-compose-hascoapi-development.yml up --build -d
 ```
 This will build and start the api container, along with the necessary services such as the database.
 
-### Access the HASCO/Repo-Development API
+### Step 4: Access the HASCO/Repo-Development API
 
 Once the container is up and running, you can access the API in your web browser at:
 
 ```
 http://localhost:9000
 ```
+## Access sbt Terminal (If Needed)
 
-### API Testing
-For testing the API endpoints, you can use tools like Postman or cURL. Ensure your API endpoints are functioning correctly.
+It is possible to access the sbt terminal directly using tmux, without restarting the container, enabling real-time code execution, adjustments, and debugging.
 
-### Running Tests
-
-To run unit tests for the API, access the API container:
-```
-docker exec -it hascoapi bash
-```
+Open a terminal and execute the following commands:
 
 ```
-sbt test
+cd hascorepo
+
+docker exec -it hascorepo-hascoapi-1 bash 
+tmux attach -t hascoapi
+
 ```
+
+With this setup, you have full control over the API development workflow by accessing and managing the sbt runtime directly within Docker, facilitating iterative API development and debugging.
 
 ## Debugging
 If you encounter issues while developing, you can check the logs for the API container:

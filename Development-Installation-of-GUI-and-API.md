@@ -63,6 +63,22 @@ Once the containers are up, you can access:
 - Fuseki Yasgui Front-End at: http://localhost:8888
 - HASCO API at: http://localhost:9000
 
+## Access sbt Terminal (If Needed)
+
+It is possible to access the sbt terminal directly using tmux, without restarting the container, enabling real-time code execution, adjustments, and debugging.
+
+Open a terminal and execute the following commands:
+
+```
+cd hascorepo
+
+docker exec -it hascorepo-hascoapi-1 bash 
+tmux attach -t hascoapi
+
+```
+
+With this setup, you have full control over the API development workflow by accessing and managing the sbt runtime directly within Docker, facilitating iterative API development and debugging.
+
 ## Next Steps
 Once the system is up and running, you can start working with the GUI and API, or proceed to configure additional settings as necessary.
 
