@@ -10,19 +10,28 @@
 
 ***
 
-## Walk-tru Adding an SDD to HascoRepo
+## TUTORIAL: Adding an SDD Template file to HascoRepo
 
-### Add a SDD Template
+<br>
+
+| Index |
+| -------- |
+|  [STEP #1 - Login and SDD Template Page](#step-1---login-and-sdd-template-page) |
+|  [STEP #2 - Login and SDD Template Page](#step-2---add-new-sdd-template) |
+|  [STEP #3 - Ingest SDD Template](#step-3---ingest-sdd-template) |
+|  [FINAL STEP - Conclusion](#final-step---conclusion) |
+|  [Considerations and Warnings](#considerations-and-warnings) |
 
 
-### [Step 1 Link](#step-2)
-
+### Add an SDD Template
 
 #### Requirements
 
 |File | Location |
 | --------| --------|
-| NHANES BMX | [**hascorepo Repo Location**]/examples/sdd/SDD-NHANES-BMX.xlmx |
+| NHANES BMX | [**hascorepo Repo Location**]/examples/sdd/SDD-NHANES-BMX.xlsx |
+
+***
 
 ### STEP #1 - Login and SDD Template Page
 
@@ -31,19 +40,59 @@
 3. Choose your prefered view using button-icons on the right<br>
 3.1 For this tutorial purpouse we will be using **Card View**
 
-### STEP #2
+***
+
+### STEP #2 - Add New SDD Template
 
 1. Press the **+ Add New SDD** button
 2. Wait for the **Add Form** page to load
 3. Fill the required fields:<br>
-3.1 Name: **NHANES BMX<br>
+3.1 Name: **NHANES BMX**<br>
 3.2 Version: **1**<br>
-3.3 Upload file: **SDD-NHANES-BMX.xlmx**<br>
-4. Click the **Save** button.
-
+3.3 Upload file: **SDD-NHANES-BMX.xlsx**<br>
+<br>
 Your should have someting linke this image<br>
+
 ![image](https://github.com/user-attachments/assets/848343b7-6c3f-42c7-bda9-52fd639e4ded)
 
+4. Click the **Save** button.
+5. There will be visible a success message if all goes OK.
+
+***
+
+### STEP #3 - Ingest SDD Template
+
+1. Locate the Card with the name **NHANES BMX**
+2. Press button **Ingest**
+3. There should be visible a success message **The SDD selected was successfully submited for Ingestion.**<br>
+3.1. This will begin the Ingestion Process with the API.<br>
+3.2. There will be a status field stating that progess, the objective is to have **PROCESSED** in it.<br>
+3.3. If not refresh your browser page<br>
+4. You sould have someting like this by now.
+
+![image](https://github.com/user-attachments/assets/b189ea1c-0300-4d8c-ad71-ec52e6f7c9e4)
+
+
+***
+
+### FINAL STEP - Conclusion
+
+This completes the Add New SDD Template file to Hascorepo, you can check for you Semantic Data Dictionary info on the location:
+
+1. Menu **Study Elements**
+2. Sub-menu **Manage Semantic Data Dictionary**
+3. There should be there a new entry called **NHANES-BMX**
+
+![image](https://github.com/user-attachments/assets/84995694-0e1e-4150-8b40-07c648f50a55)
+
+***
+
+### Considerations and Warnings
+
+**Warning:** In case you Uningest or Delete the Template file, all the Semantic Data Dictionaries will also be deleted.
+
+
+***
 
 <br><br><br><br>
 [Next](Ingesting-Information-about-contents-sources-STR)
