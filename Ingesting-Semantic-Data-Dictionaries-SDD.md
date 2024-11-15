@@ -53,7 +53,7 @@
 <br>
 Your should have someting linke this image<br>
 
-![image](https://github.com/user-attachments/assets/848343b7-6c3f-42c7-bda9-52fd639e4ded)
+![image](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/4.7.1.png?raw=true)
 
 4. Click the **Save** button.
 5. There will be visible a success message if all goes OK.
@@ -70,7 +70,7 @@ Your should have someting linke this image<br>
 3.3. If not refresh your browser page<br>
 4. You sould have someting like this by now.
 
-![image](https://github.com/user-attachments/assets/b189ea1c-0300-4d8c-ad71-ec52e6f7c9e4)
+![image](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/4.7.2.png?raw=true)
 
 
 ***
@@ -83,7 +83,7 @@ This completes the Add New SDD Template file to Hascorepo, you can check for you
 2. Sub-menu **Manage Semantic Data Dictionary**
 3. There should be there a new entry called **NHANES-BMX**
 
-![image](https://github.com/user-attachments/assets/84995694-0e1e-4150-8b40-07c648f50a55)
+![image](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/4.7.3.png?raw=true)
 
 ***
 
