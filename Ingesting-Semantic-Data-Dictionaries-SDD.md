@@ -15,7 +15,7 @@
 ### Add a SDD Template
 
 
-### [Step 1 Link](#back)
+### [Step 1 Link](#step-2)
 
 
 #### Requirements
