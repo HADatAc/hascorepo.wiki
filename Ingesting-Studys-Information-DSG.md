@@ -6,9 +6,9 @@ The DSG contains the following two specific sheets:Studies are where data acquis
 * human elicitation activities (e.g., questionnaires)
 * generation activities (e.g., simulations)
  
-4.6.1. [Basic Study Properties (STD)](Basic-Study-Properties-STD)
+4.6.1. [Basic Study Properties (STD inside DSG)](Basic-Study-Properties-STD)
 
-4.6.2. [Information about Study Object Collections (SSD)](Information-about-Study-Object-Collections)
+4.6.2. [Information about Study Object Collections (SSD inside of DSG)](Information-about-Study-Object-Collections)
 
 [Next](Ingesting-Semantic-Data-Dictionaries-SDD)
 
