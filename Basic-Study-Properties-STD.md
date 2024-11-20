@@ -2,4 +2,6 @@
 
 [Next](Information-about-Study-Object-Collections)
 
+[Previous](Ingesting-Studys-Information-DSG)
+
 [Back](Ingesting-Studys-Information-DSG)
