@@ -1,6 +1,6 @@
 # 3. Logging In
 
-Using your preferred Browser, access your HASCO/Repo instance going to http://localhost:8081/
+Using your preferred Browser, access your HASCO/Repo instance going to "http://localhost:8081/"
 
 Once inside the HASCO/Repo's landing page, the access to the login page is available by clicking the "Login" link at the top right part of the page as shown in the image below. If a user is currently connected to the HASCO/Repo application, the application is going to show the name of the current user instead of the login link. 
  
