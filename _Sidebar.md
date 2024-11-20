@@ -11,6 +11,7 @@
 2. [Setting Up](Setting-Up)  
    2.1. [Software Configuration](Software-Configuration)   
    2.2. [Knowledge Graph Bootstrap](Knowledge-Graph-Bootstrap)  
+3. [Logging In](Logging-In)  
 4. [Building Your First Scientific Knowledge Graph](Building-Your-First-Scientific-Knowledge-Graph)  
    4.1. [Study Content](https://github.com/HADatAc/hascorepo/wiki/Study-Content)   
    4.2. [Loading Content into the Repository](https://github.com/HADatAc/hascorepo/wiki/Loading-Content-into-the-Repository)   
