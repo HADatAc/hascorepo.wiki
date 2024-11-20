@@ -22,8 +22,6 @@ To keep things simple, we suggest that during the process of ingesting study con
 
 Finally, and optional DOI file may be used to annotate the Digital Object Identifier (DOI) that was used to derive the data in a DA file, if any. This file can only be submitted for ingestion after the DA files have been ingested.
 
-[Next](Ingesting-Studys-Instrument-Information-INS)
-
-[Previous](Loading-Content-into-the-Repository)
+[ [Previous](Loading-Content-into-the-Repository) | [Next](Ingesting-Studys-Instrument-Information-INS) ]
 
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
