@@ -8,9 +8,9 @@ This guide contains the following sections:
 
 1. [Installation](Installation)  
 
-2. [Maintaining](Maintaining)  
+2. [Setting Up](Setting-Up)  
 
-3. [Setting Up](Setting-Up)  
+3. [Logging In](Logging-In)
 
 4. [Building Your First Scientific Knowledge Graph](Building-Your-First-Scientific-Knowledge-Graph)  
 
