@@ -96,6 +96,6 @@ This completes the Add New SDD Template file to Hascorepo, you can check for you
 
 <br>
 
-|[Previous](Ingesting-Studys-Information-DSG) | [Next](Ingesting-Information-about-contents-sources-STR) |
+[ [Previous](Ingesting-Studys-Information-DSG) | [Next](Ingesting-Information-about-contents-sources-STR) ]
 
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
