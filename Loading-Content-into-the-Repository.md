@@ -8,8 +8,6 @@ In HASCO/Repo, the loading of content into the repository consists of a user sel
 
 ### Ingesting Knowledge from Loaded Content
 
-[Next](Ingesting-Loaded-Content-into-Knowledge-Graph)
-
-[Previous](Study-Content)
+[ [Previous](Study-Content) | [Next](Ingesting-Loaded-Content-into-Knowledge-Graph) ]
 
 [Back](Building-Your-First-Scientific-Knowledge-Graph)
