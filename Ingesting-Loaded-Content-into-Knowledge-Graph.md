@@ -2,7 +2,7 @@
 
 The blue box in the diagram below shows the categories of metadata files required to ingest the data fed through message streams. The grey box in the diagram below (which includes everything inside of the blue box) shows the categories of metadata files required to ingest the data fed through data files.
  
-![](https://raw.githubusercontent.com/paulopinheiro1234/hadatac-screenshots/master/Sec3/StudyMetadataFiles.png)
+![](https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/4.3-MT-dependencies.png?raw=true)
 
 Each white box in the diagram corresponds to one file category. The arrows connecting the white boxes show how one file category relies on another file category. For example, an SSD file can only be ingested after its corresponding STD file has been ingested, and a DA file can only be ingested when its corresponding STR files have  also been ingested. In that way, we can see, for example, that STD, SDD, and DPL files can be ingested at any time, since they do not depend on other metadata files. We also see that an STR file can only be ingested after its corresponding SSD, SDD, and DPL files have been ingested.
 
