@@ -10,4 +10,4 @@ The DSG contains the following two specific sheets:Studies are where data acquis
 
 4.6.2. [Information about Study Object Collections (SSD inside of DSG)](Information-about-Study-Object-Collections)
 
-4.6.3. [Uploading and ingesting your first DSG]()
+4.6.3. [Uploading and ingesting your first DSG](https://github.com/HADatAc/hascorepo/wiki/Uploading-and-ingesting-your-first-DSG)
