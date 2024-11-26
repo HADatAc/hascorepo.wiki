@@ -1,5 +1,5 @@
 The full process of upload and ingestion of your DSG metadata template consists of 3 steps:
-1. [Upload]()
+1. [Upload](https://github.com/HADatAc/hascorepo/wiki/Uploading-and-ingesting-your-first-DSG#1-upload-your-dsg)
 2. [Ingest]()
 3. [Check the ingested study]().
 
