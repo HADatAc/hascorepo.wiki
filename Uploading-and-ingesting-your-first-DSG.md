@@ -1,3 +1,5 @@
+## Upload your DSG
+
 To upload your first DSG, you must be logged into the HASCO/REPO interface.
 
 Now, you must select the **Manage DSG Templates** in the **Study Elements** menu.
@@ -18,6 +20,7 @@ Now you must upload your DSG file and type Name, Version and any comment about t
 Returning to the **Manage DSG Templates** window, you will see your DSG file in the status **"UNPROCESSED"**.
 ![UnprocessedMode_tableMode](https://github.com/user-attachments/assets/2344c716-c093-4acc-b751-cc508eb44d92)
 
+## Ingest
 Now, you must select your DSG file and press the **Ingest** button.
 ![toIngest_tableMode](https://github.com/user-attachments/assets/c0d4aecb-69eb-4d80-95ff-9fe12d667cfb)
 
