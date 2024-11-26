@@ -1,5 +1,9 @@
-## Upload your DSG
+The full process of upload and ingestion of your DSG metadata template consists of 3 steps:
+1. [Upload]()
+2. [Ingest]()
+3. [Check the ingested study]().
 
+## 1. Upload your DSG
 To upload your first DSG, you must be logged into the HASCO/REPO interface.
 
 Now, you must select the **Manage DSG Templates** in the **Study Elements** menu.
@@ -8,7 +12,7 @@ Now, you must select the **Manage DSG Templates** in the **Study Elements** menu
 
 For the next steps, you can choose between two view modes: Table and Card views.
 
-## Table
+### Table
 
 Add a new DSG file typing in the button **Add New DSG**.
 ![AddNewDSG_tableMode](https://github.com/user-attachments/assets/90594653-e976-4063-afb4-629ae6dd6596)
@@ -19,18 +23,6 @@ Now you must upload your DSG file and type Name, Version and any comment about t
 
 Returning to the **Manage DSG Templates** window, you will see your DSG file in the status **"UNPROCESSED"**.
 ![UnprocessedMode_tableMode](https://github.com/user-attachments/assets/2344c716-c093-4acc-b751-cc508eb44d92)
-
-## Ingest
-Now, you must select your DSG file and press the **Ingest** button.
-![toIngest_tableMode](https://github.com/user-attachments/assets/c0d4aecb-69eb-4d80-95ff-9fe12d667cfb)
-
-Immediately your page is refreshed and your DSG file turns to **"WORKING_STD"** status.
-![WorkingSTDMode_tableMode](https://github.com/user-attachments/assets/d12215ee-8b58-4e13-aff1-fbbe6e1f49f9)
-
-Two next able status are **"PROCESSED_STD"** and **"PROCESSED"**.
-![ProcessedSTD_tableMode](https://github.com/user-attachments/assets/d86529e9-19dc-4214-a27d-1f0162e66dd8)
-![Processed_tableMode](https://github.com/user-attachments/assets/3376f146-5bb0-4f9c-8e0b-b25e6453d135)
-
 
 ## Card
 
@@ -44,6 +36,21 @@ Now you must upload your DSG file and type Name, Version and any comment about t
 Returning to the **Manage DSG Templates** window, you will see your DSG file in the status **"UNPROCESSED"**.
 ![UnprocessedMode](https://github.com/user-attachments/assets/60db0465-37e8-4b17-96de-0eb1923eb94d)
 
+## 2. Ingest your DSG
+
+### Table
+
+Now, you must select your DSG file and press the **Ingest** button.
+![toIngest_tableMode](https://github.com/user-attachments/assets/c0d4aecb-69eb-4d80-95ff-9fe12d667cfb)
+
+Immediately your page is refreshed and your DSG file turns to **"WORKING_STD"** status.
+![WorkingSTDMode_tableMode](https://github.com/user-attachments/assets/d12215ee-8b58-4e13-aff1-fbbe6e1f49f9)
+
+Two next able status are **"PROCESSED_STD"** and **"PROCESSED"**.
+![ProcessedSTD_tableMode](https://github.com/user-attachments/assets/d86529e9-19dc-4214-a27d-1f0162e66dd8)
+![Processed_tableMode](https://github.com/user-attachments/assets/3376f146-5bb0-4f9c-8e0b-b25e6453d135)
+
+### Card
 Now, you must press the **Ingest** button on the DSG card.
 ![toIngest](https://github.com/user-attachments/assets/ba189c88-329f-426e-8d65-d52082470f8b)
 
@@ -53,6 +60,8 @@ Immediately your page is refreshed and your DSG file turns to **"WORKING_STD"** 
 Two next able status are **"PROCESSED_STD"** and **"PROCESSED"**.
 ![ProcessedSTD](https://github.com/user-attachments/assets/cb5275df-59b8-4dc1-89f9-b44fadc79070)
 ![Processed](https://github.com/user-attachments/assets/04f0c275-b3c8-4373-834e-4468a0ec1895)
+
+## 3. Check your ingested study
 
 To check your ingested studies, you need to go to **"Manage Studies"** in the **"Study Elements"** menu.
 ![AccessIngestedStudies](https://github.com/user-attachments/assets/6725a983-38d3-4a29-b67f-7550aa2e06a6)
