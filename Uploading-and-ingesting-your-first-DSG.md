@@ -1,7 +1,7 @@
 This tutorial was split into 3 steps:
 1. [Upload](https://github.com/HADatAc/hascorepo/wiki/Uploading-and-ingesting-your-first-DSG#1-upload-your-dsg)
 2. [Ingest](https://github.com/HADatAc/hascorepo/wiki/Uploading-and-ingesting-your-first-DSG#2-ingest-your-dsg)
-3. [Check the ingested study]().
+3. [Check the ingested study](https://github.com/HADatAc/hascorepo/wiki/Uploading-and-ingesting-your-first-DSG#3-check-your-ingested-study).
 
 ## 1. Upload your DSG
 To upload your first DSG, you must be logged into the HASCO/REPO interface.
