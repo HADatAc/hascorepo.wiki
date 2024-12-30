@@ -42,10 +42,12 @@ Running this command helps avoid any potential issues related to:
 
 ### Step 3: Build and Start the Containers
 
-Use Docker Compose to build and start the containers for both the Drupal interface and the database:
+Before building and starting the containers, you must specify the branch you want to use for the components. This ensures that all the repositories and services are aligned to the same version.
+
+To build and start the containers, run the following command, replacing YOUR_BRANCH_NAME with the desired branch (e.g., DEVELOPMENT_V0.9 or RELEASE_V0.8):
 
 ```
-docker-compose -f docker-compose-hascorepo-development.yml up --build -d
+BRANCH=YOUR_BRANCH_NAME docker-compose -f docker-compose-hascorepo-development.yml up --build -d
 ```
 This command will:
 
@@ -54,6 +56,16 @@ This command will:
 - Set up the Drupal container (drupal service) with all the necessary configurations.
 - Set up the Fuseki service for SPARQL endpoints.
 - Set up the hascoapi service for API access.
+
+#### Important Notes:
+- The BRANCH environment variable is required. If it is not specified, the build process will fail with an error.
+- Ensure the branch exists in all repositories, as mismatches or missing branches will cause errors during the build.
+
+#### Example Usage: To start the containers using the branch DEVELOPMENT_V0.9:
+
+```
+BRANCH=DEVELOPMENT_V0.9 docker-compose -f docker-compose-hascorepo-development.yml up --build -d
+```
 
 ### Step 4: Access the HASCO/Repo Interface
 
