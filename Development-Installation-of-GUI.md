@@ -41,15 +41,23 @@ Running this command helps avoid any potential issues related to:
 - **Container conflicts**: If containers are already running, Docker Compose may encounter conflicts trying to start new ones on the same ports or networks.
 
 ### Step 3: Start the GUI Development Environment
+Before starting the GUI environment, you must specify the branch you want to use. This ensures that the Drupal container uses the correct version of themes, modules, and configurations.
 
-Since the entrypoint.sh script already handles the automatic installation of modules, themes, and other Drupal configurations, you can directly start the environment using Docker Compose.
-
-To run only the GUI environment (Drupal), execute:
+Since the entrypoint.sh script already handles the automatic installation of modules, themes, and other Drupal configurations, you can directly start the environment using Docker Compose. To run only the GUI environment (Drupal), execute the following command, replacing YOUR_BRANCH_NAME with the desired branch (e.g., DEVELOPMENT_V0.9 or RELEASE_V0.8):
 
 ```
-docker-compose -f docker-compose-hascogui-development.yml up --build -d
+BRANCH=YOUR_BRANCH_NAME docker-compose -f docker-compose-hascogui-development.yml up --build -d
 ```
 This will build and start the drupal container, along with the necessary services such as the database.
+
+#### Important Notes
+- The BRANCH environment variable is mandatory. If it is not specified, the build process will fail with an error.
+- Ensure the branch exists in all required repositories for themes and custom modules.
+
+#### Example Usage: To start the GUI environment using the branch DEVELOPMENT_V0.9:
+```
+BRANCH=DEVELOPMENT_V0.9 docker-compose -f docker-compose-hascogui-development.yml up --build -d
+```
 
 ### Step 4: Access the HASCO/Repo-Development GUI
 
