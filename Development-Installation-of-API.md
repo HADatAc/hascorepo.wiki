@@ -42,12 +42,23 @@ Running this command helps avoid any potential issues related to:
 
 ### Step 3: Start the API Development Environment
 
-Use Docker Compose to build and start the container for the API service. In the hascorepo directory, run:
+Before starting the API environment, you must specify the branch you want to use. This ensures that the API service uses the correct version of the codebase. To build and start the API container, execute the following command, replacing YOUR_BRANCH_NAME with the desired branch (e.g., DEVELOPMENT_V0.9 or RELEASE_V0.8):
 
 ```
-docker-compose -f docker-compose-hascoapi-development.yml up --build -d
+BRANCH=YOUR_BRANCH_NAME docker-compose -f docker-compose-hascoapi-development.yml up --build -d
 ```
 This will build and start the api container, along with the necessary services such as the database.
+
+#### Important Notes
+
+- The BRANCH environment variable is mandatory. If it is not specified, the build process will fail with an error.
+- Ensure the branch exists in the hascoapi repository to avoid build errors.
+
+#### Example Usage: To start the API environment using the branch DEVELOPMENT_V0.9:
+
+```
+BRANCH=DEVELOPMENT_V0.9 docker-compose -f docker-compose-hascoapi-development.yml up --build -d
+```
 
 ### Step 4: Access the HASCO/Repo-Development API
 
