@@ -11,7 +11,8 @@ Before proceeding, ensure that you have the following installed:
 - Git: For managing code changes. Download it from: https://git-scm.com/
 
 ## Steps
-### Clone the HASCO/Repo Repository
+
+### Step 1: Clone the HASCO/Repo Repository
 
 Start by cloning the HASCO/Repo repository, which includes the API code:
 ```
