@@ -30,5 +30,8 @@
    5.2. [Retrieving Content](Retrieving-Content)   
    5.3. [Analyzing Retrieved Content](Analyzing-Retrieved-Content)  
 6. [Testing](Testing)
-   6.1. [API Connection check](API-Connection-check) 
+
+6.1 [API Connection Test](API Connection Tes) 
+
+6.2 [Fuseki Connection Test](Fuseki Connection Test) 
  
